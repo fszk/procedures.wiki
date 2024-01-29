@@ -1,1 +1,1 @@
-Welcome to the instruments wiki!
+Welcome to the instruments wiki! Here you will find some quick procedures and steps about the data acquisition.
