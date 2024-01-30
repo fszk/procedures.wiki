@@ -11,7 +11,7 @@ The main recommendation that emerged during the practice on board concerns the u
 5. report the payout value of 600 in the payout field, _and not 630_, in order to ensure that the maximum depth will be at a reasonable safety distance from the bottom
 6. start the profile<br>_slowly first, at 20 m/min_, then faster, at 40 m/min, then up to 60 m/min = 1 m/s.
 7. continue to monitor the CTD value and its difference with the winch
-8. once close to the bottom area<br>_e.g. payout of 550_<br>slow the descent to 40 m/min, then 20 m/min, and increment the payout value with precaution<br>_e.g. from 600 to 620_
+8. once close to the bottom area<br>_e.g. the winch unrolled 550m_<br>slow the descent to 40 m/min, then 20 m/min, and increment the payout value with precaution<br>_e.g. from 600 to 620_
 8. check if the altimeter catches the bottom: the bottom should be detected at a distance of 50 to 30 meters
 9. if the altimeter does not catch the bottom: stop the profile, proceed to the final operations, and prepare to upcast
 9. if the altimeter responds well, use its value to finish the profile by stopping at a security distance of 10-15 meters
