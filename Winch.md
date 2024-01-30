@@ -8,7 +8,7 @@ The main recommendation that emerged during the practice on board concerns the u
 2. round down to the nearest decade<br>e.g. if 677m consider _670m_
 3. subtract a safety distance<br>e.g. 40m, corresponding to the altimeter range: 670m - 40m = _630m_
 4. consider this depth value, and find its correspondence with the length of the cable<br>e.g. according to our observations, 630m of depth corresponds to 600m of cable
-5. report the payout value of 600 in the payout field, _and not 630_, in order to ensure that the maximum reached depth will be at a reasonable safety distance from the bottom
+5. report the payout value of 600 in the payout field, _and not 630_, in order to ensure that the maximum depth will be at a reasonable safety distance from the bottom
 6. start the profile<br>_slowly first, at 20 m/min_, then faster, at 40 m/min, then up to 60 m/min = 1 m/s.
 7. continue to monitor the CTD value and its difference with the winch
 8. once close to the bottom area<br>_e.g. payout of 550_<br>slow the descent to 40 m/min, then 20 m/min, and increment the payout value with precaution<br>_e.g. from 600 to 620_
