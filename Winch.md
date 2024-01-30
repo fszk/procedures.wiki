@@ -1,8 +1,12 @@
 ## Winch length vs. CTD depth
 
 ### _e.g. on Gaia Blu_
-The winch indicated a cable length not matching the CTD depth. The value was less important than depth (e.g. 50 m for CTD, 48 m for winch), and its difference increased when the profile went deeper. The depth of the CTD is robust and reliable, inferred from the pressure sensor, while the length of the cable, digitally calculated from the winch parameters, has proven to be unreliable from a safety point of view. The risk is, if used alone without the CTD information , to bring the probe to the bottom. Repeated observations have shown that the difference increases with depth (e.g. approximately 5 m difference at 100 m depth, 50 m at 1000 m, and up to 300 m at 3000 m). See **Fig. 1.**
-The main recommendation that emerged during the practice on board concerns the use of the winch by checking the difference between the unrolled length and the CTD depth. Once the definitive correspondence between the cable length and the CTD depth has been established, a simple procedure could be, for each profile:
+The winch indicated a cable length that was not matching the CTD depth. **The value was less important than depth** (e.g. 48 m of cable, 50 m for CTD depth), and the difference increased when the profile was deeper. The CTD depth is robust and reliable, inferred from the pressure sensor **_(REF: decibar incertitudes, depth equivalence, TEOS functions)_**, while the length of the cable, digitally calculated from the winch parameters, has proven to be unreliable from a safety point of view. The risk is to bring the probe to the bottom if used without the CTD information. Repeated observations have shown that the difference increases with depth (e.g. approximately 5 m difference at 100 m depth, 50 m at 1000 m, and up to 300 m at 3000 m,  see **Fig. 1.**). 
+
+Example: the bottom is at 3000m, the winch payout is programmed at 2900m "to stop before", but in reality the bottom will reached at 2700m of cable.
+
+
+The main recommendation that emerged from the practice on board is to check systematically the difference between the unrolled cable length of the wind and the CTD depth given from the pressure sensor. Once a stable correspondence between the cable length and the CTD depth has been established empirically, a simple procedure could be, for each profile:
 
 1. check the local depth using the acoustic multibeam data<br>_e.g. 677m_ 
 2. round down to the nearest decade<br>e.g. if 677m consider _670m_
