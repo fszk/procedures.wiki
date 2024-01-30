@@ -1,4 +1,4 @@
-### Winch length vs. CTD depth, _e.g. on Gaia Blu_
+## Winch length vs. CTD depth, _e.g. on Gaia Blu_
 
 The winch indicated a cable length that was not matching the CTD depth. **The value was less important than depth** (e.g. 48 m of cable, 50 m for CTD depth), and the difference increased when the profile was deeper. The CTD depth is robust and reliable, inferred from the pressure sensor **_(REF: decibar incertitudes, depth equivalence, TEOS functions)_**, while the length of the cable, digitally calculated from the winch parameters, has proven to be unreliable from a safety point of view. The risk is to bring the probe to the bottom if used without the CTD information. Repeated observations have shown that the difference increases with depth (e.g. approximately 5 m difference at 100 m depth, 50 m at 1000 m, and up to 300 m at 3000 m,  see **Fig. 1.**). 
 
