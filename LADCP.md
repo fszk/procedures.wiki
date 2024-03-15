@@ -42,13 +42,14 @@
 # Compact
 
 ## Once you get the instrument back
-
+**Stop recording **<br>
 BBTALK<br>
 COM11<br>
 Send Break<br>
 Close<br>
 
 <br>
+**Recover data MASTER**<br>
 WINDSC<br>
 Cancel<br>
 ADCP: COM11<br>
@@ -58,7 +59,10 @@ Increase 115200: YES<br>
 Download<br>
 ADCP: COM11<br>
 Baud back to 9600<br>
-CHECK DATA<br>
+
+**Check data **<br>
+WINSC<br>
+Open...<br>
 
 <br>
 BBTALK<br>
@@ -67,6 +71,7 @@ Send Break<br>
 Close<br>
 
 <br>
+**Recover data SLAVE**<br>
 WINDSC<br>
 Cancel<br>
 ADCP: COM8<br>
@@ -79,29 +84,31 @@ Baud back to 9600<br>
 CHECK DATA<br>
 
 <br>
+**Cancel data SLAVE**<br>
 BBTALK<br>
 COM8<br>
-
 <br>
 WINDSC<br>
 Cancel<br>
 ADCP: COM8<br>
 File: Erase Recorder Data<br>
-Send script slave_new.scr<br>
+**Start acquisition SLAVE**<br>
+Send script **_slave_new.scr_**<br>
 ...<br>
 >cs<br>
 OK!<br>
 
 <br>
+**Cancel data MASTER**<br>
 BBTALK<br>
 COM11<br>
-
 <br>
 WINDSC<br>
 Cancel<br>
 ADCP: COM11<br>
 File: Erase Recorder Data<br>
-Send script master_new.scr<br>
+**Start acquisition MASTER**<br>
+Send script **_master_new.scr_**<br>
 ...<br>
 >cs<br>
 OK!<br>
