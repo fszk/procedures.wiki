@@ -1,40 +1,40 @@
 # LADCP procedure
 
 ## Set up:
-* - connect MASTER to MASTER, SLAVE to SLAVE
-* - COM11 MASTER
-* - COM8 SLAVE
-* - Launch BBTalk COM8 SLAVE
-* - Instrument responds [Break Wakep A]
-* - Set TSAAMMGGHHMMSS and push enter
-* - COM8 on SLAVE
-* - launch the script **_slave_new.scr_**, enter and the setting will show up
-* - COM11 on MASTER
-* - launch the script **_master_new_**.scr, enter and the setting will show up
-* - Disconnect cables
-* - Put the tap on
-* - ADCPs ready for profiling
+* connect MASTER to MASTER, SLAVE to SLAVE
+* COM11 MASTER
+* COM8 SLAVE
+* Launch BBTalk COM8 SLAVE
+* Instrument responds [Break Wakep A]
+* Set TSAAMMGGHHMMSS and push enter
+* COM8 on SLAVE
+* launch the script **_slave_new.scr_**, enter and the setting will show up
+* COM11 on MASTER
+* launch the script **_master_new_**.scr, enter and the setting will show up
+* Disconnect cables
+* Put the tap on
+* ADCPs ready for profiling
 
 ## Get data:
-* - connect MASTER to MASTER, SLAVE to SLAVE
-* - commut to MASTER to close the acquisition
-* - Launch WINSC, select Recover data from ADCP's recorder, OK
-* - Select Dir: C\cartella\..., OK
-* - program asks for Baud increase to 115200: YES
-* - one time data is downloaded, ADCP Setting, set back the Baud to 9600
+* connect MASTER to MASTER, SLAVE to SLAVE
+* commut to MASTER to close the acquisition
+* Launch WINSC, select Recover data from ADCP's recorder, OK
+* Select Dir: C\cartella\..., OK
+* program asks for Baud increase to 115200: YES
+* one time data is downloaded, ADCP Setting, set back the Baud to 9600
 
-* - commut to SLAVE
-* - Recover data from ADCP's recorder, OK
-* - Select Dir: C\cartella\..., OK
-* - program asks for Baud increase to 115200: YES
-* - one time data is downloaded, ADCP Setting, set back the Baud to 9600
+* commut to SLAVE
+* Recover data from ADCP's recorder, OK
+* Select Dir: C\cartella\..., OK
+* program asks for Baud increase to 115200: YES
+* one time data is downloaded, ADCP Setting, set back the Baud to 9600
 
-* - Data check
+* Data check
 
-* - commut to MASTER 
-* - Erase Recorder Data
-* - commut to SLAVE 
-* - Erase Recorder Data
+* commut to MASTER 
+* Erase Recorder Data
+* commut to SLAVE 
+* Erase Recorder Data
 
 
 ***
@@ -45,7 +45,7 @@ COM11<br>
 Send Break<br>
 Close<br>
 
-<br><br>
+<br>
 WINDSC<br>
 Cancel<br>
 ADCP: COM11<br>
@@ -57,13 +57,13 @@ ADCP: COM11<br>
 Baud back to 9600<br>
 CHECK DATA<br>
 
-<br><br>
+<br>
 BBTALK<br>
 COM8<br>
 Send Break<br>
 Close<br>
 
-<br><br>
+<br>
 WINDSC<br>
 Cancel<br>
 ADCP: COM8<br>
@@ -75,11 +75,11 @@ ADCP: COM8<br>
 Baud back to 9600<br>
 CHECK DATA<br>
 
-<br><br>
+<br>
 BBTALK<br>
 COM8<br>
 
-<br><br>
+<br>
 WINDSC<br>
 Cancel<br>
 ADCP: COM8<br>
@@ -89,11 +89,11 @@ Send script slave_new.scr<br>
 >cs<br>
 OK!<br>
 
-<br><br>
+<br>
 BBTALK<br>
 COM11<br>
 
-<br><br>
+<br>
 WINDSC<br>
 Cancel<br>
 ADCP: COM11<br>
