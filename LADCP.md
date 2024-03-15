@@ -39,6 +39,7 @@
 
 ***
 
+# Compact
 
 BBTALK<br>
 COM11<br>
