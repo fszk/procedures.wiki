@@ -60,7 +60,7 @@ Download<br>
 ADCP: COM11<br>
 Baud back to 9600<br>
 
-###Check data
+### Check data
 WINSC<br>
 Open...<br>
 
