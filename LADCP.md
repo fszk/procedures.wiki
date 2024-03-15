@@ -41,6 +41,8 @@
 
 # Compact
 
+## Once you get the instrument back
+
 BBTALK<br>
 COM11<br>
 Send Break<br>
