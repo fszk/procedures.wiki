@@ -106,7 +106,7 @@ Cancel<br>
 ADCP: COM11<br>
 File: Erase Recorder Data<br>
 
-### Start acquisition MASTER**<br>
+### Start acquisition MASTER
 Send script **_master_new.scr_**<br>
 ...<br>
 >cs<br>
